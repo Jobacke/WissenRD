@@ -14,7 +14,7 @@ import {
   norm, schluesselFuer, slugFuer, markdownFuer, vorlesetextFuer, htmlAusText, suche, funkListe
 } from "./text.js";
 
-const VERSION = `v${self.APP_VERSION} (Build ${self.APP_BUILD})`;
+const VERSION = `Version ${self.APP_VERSION}`;
 const app = initializeApp(firebaseConfig);
 const auth = getAuth(app);
 const db = initializeFirestore(app, {
@@ -1267,7 +1267,7 @@ function zeigeEinstellungen() {
     <section class="einst">
       <div class="einst-kopf">
         <h2>Einstellungen</h2>
-        <div class="einst-meta"><span>v${esc(self.APP_VERSION)}</span><span>Daten #${st.datenversion}</span><span>${st.eintraege.length} Einträge</span></div>
+        <div class="einst-meta"><span>Version ${esc(self.APP_VERSION)}</span><span>Daten #${st.datenversion}</span><span>${st.eintraege.length} Einträge</span></div>
       </div>
 
       <div class="gruppe">
