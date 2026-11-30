@@ -23,6 +23,10 @@ service cloud.firestore {
       allow read: if istLeser();
       allow write: if istRedakteur();
     }
+    // Fallsimulator (simulator.vjbackhaus.de): Verlauf, Wiederholungen und laufende Fälle – nur dein Konto
+    match /sim_nutzer/{uid}/{rest=**} {
+      allow read, write: if istRedakteur() && request.auth.uid == uid;
+    }
     // Alles andere ist gesperrt
     match /{rest=**} {
       allow read, write: if false;
