@@ -1,6 +1,6 @@
 {
-  "version": "1.15.3",
-  "build": 34,
+  "version": "1.15.4",
+  "build": 35,
   "date": "2026-12-07",
-  "notes": "Klick auf die Versionsnummer prüft und übernimmt eine neuere Version sofort"
+  "notes": "Versionsnummer einheitlich als antippbares Badge im Header neben dem App-Titel"
 }
